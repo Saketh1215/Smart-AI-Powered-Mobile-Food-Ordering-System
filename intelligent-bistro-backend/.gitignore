@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Environment files - CRITICAL: Never commit these
+.env
+.env.local
+.env.development
+.env.production
+.env*.local
+
+# Logs
+logs/
+*.log
+
+# Debug
+npm-debug.*
+yarn-debug.*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
